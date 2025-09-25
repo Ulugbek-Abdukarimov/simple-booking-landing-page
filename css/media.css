@@ -1,0 +1,688 @@
+@media (max-width: 1155px) {
+  
+body{
+    max-width: 1155px;
+}
+.container{
+    max-width: 1155px;
+
+}
+
+.hero__shape__1{
+    height: 90%;
+    width: 500px;
+    left: -10%;
+    border-bottom-right-radius: 500px;
+}
+.hero__text {
+  top: 50%;
+  left: 63%;
+  transform: translate(-50%, -50%); 
+  width: 350px;
+}
+
+.hero__text h1{
+    font-weight: 600;
+    font-size: 27px;
+}
+
+.hero__text p{
+    font-size: 13px;
+    line-height: 1.8;
+}
+}
+
+
+@media (max-width: 1040px) {
+  
+body{
+    max-width: 1040px;
+}
+.container{
+    max-width: 1040px;
+
+}
+
+.hero__shape__1{
+    height: 83%;
+    width: 40%;
+    left: -10%;
+    border-bottom-right-radius: 500px;
+}
+.hero__shape__2{
+    height: 85%;
+    width: 470px;
+    top: 15%;
+    left: 83%;
+    border-top-right-radius: 350px;
+}
+
+.hero__phone__content{
+    height: 490px;
+    width: 240px;
+    border-radius: 35px;
+
+    top: 13%;
+    left: 20%;
+
+}
+
+.hero__phone__screen{
+    width: 220px;
+    height: 96%;
+    background-color: hsl(270, 20%, 96%);
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.hero__phone__top__notch{
+    width: 130px;
+    height: 28px;
+    border-bottom-left-radius: 18px;
+    border-bottom-right-radius: 18px;
+}
+
+
+
+.hero__text {
+  top: 50%;
+  left: 68%;
+  transform: translate(-50%, -50%); 
+  width: 340px;
+}
+
+.hero__text h1{
+    font-size: 25px;
+}
+
+.hero__text p{
+    font-size: 12px;
+}
+
+
+
+
+.hero__phone__screen__top__bar{
+    height: 65px;
+}
+
+
+.bar__profile__info__container{
+    margin-right: 0px;
+    text-align: left;
+}
+
+
+.bar__back__icon > span {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.bar__burger__icon > span{
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+
+.bar__profile__img {
+  width: 22px;
+  height: 22px;
+}
+
+.bar__profile__name{
+    font-size: 11px;
+}
+.bar__status__text{
+    font-size: 8px;
+}
+
+
+.chat__text__placeholder{
+    width: 87%;
+    height: 35px;
+    border-radius: 20px;
+    bottom: 18px;
+    left: 50%;
+}
+
+.chat__text__placeholder > div{
+    width: 27px;          
+    height: 27px;
+}
+
+.chat__text__placeholder > div .material-symbols-outlined {
+    font-size: 18px; 
+}
+
+
+
+.messages__recieved > p,
+.messages__sent > p {
+    font-size: 8px;
+}
+
+
+.chat_imgs {
+    display: flex;
+    justify-content: end;
+    gap: 10px; 
+    margin: 5px;
+    padding-right: 5px;
+}
+
+.chat_imgs img {
+    width: 37px;
+    height: 37px;
+    border-radius: 12px;
+}
+.chat__price__opitions {
+    width: 75%;
+    height: 35px;
+}
+
+.chat__price__opitions span {
+    width: 16px;
+    height: 16px;
+}
+
+.chat__price__opitions p {
+    font-size: 8px;
+    font-weight: 400;
+    margin-right: 0px;
+}
+
+.chat__price__opitions h1 {
+    color: #fff;
+    font-size: 11px;
+    font-weight: 500;
+}
+}
+
+
+@media (max-width: 855px) {
+  
+body{
+    max-width: 855px;
+    max-height: 710px;
+}
+.container{
+    max-width: 855px;
+
+}
+
+.hero__phone__content{
+    height: 425px;
+    width: 200px;
+    
+    top: 18%;
+    left: 22%;
+}
+
+.hero__phone__screen{
+    width: 185px;
+    height: 97%;
+    border-radius: 27px;
+}
+
+.hero__phone__top__notch{
+    width: 110px;
+    height: 23px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+
+
+.hero__text {
+  top: 52%;
+  left: 69%;
+  transform: translate(-50%, -50%); 
+  width: 270px;
+}
+
+.hero__text h1{
+    font-size: 22px;
+}
+
+.hero__text p{
+    font-size: 10px;
+}
+
+
+
+
+.hero__phone__screen__top__bar{
+    height: 55px;
+}
+
+
+
+.chat__text__placeholder{
+    width: 85%;
+    height: 30px;
+    border-radius: 20px;
+    bottom: 15px;
+    left: 50%;
+}
+
+.chat__text__placeholder > span{
+    top: 50%;
+    left: 25%;
+    font-size: 8px;
+    font-weight: 400;
+}
+
+.chat__text__placeholder > div{
+    width: 24px;          
+    height: 22px;
+}
+
+.chat__text__placeholder > div .material-symbols-outlined {
+    font-size: 17px; 
+}
+
+
+
+.messages__recieved > p,
+.messages__sent > p {
+    font-size: 7px;
+    max-width: 62%;
+    padding: 5px 7px;
+    margin: 5px 7px;
+    border-radius: 10px;
+}
+
+
+.chat_imgs {
+    display: flex;
+    justify-content: end;
+    gap: 10px; 
+    margin: 5px;
+    padding-right: 5px;
+    
+}
+
+.chat_imgs img {
+    width: 37px;
+    height: 37px;
+    border-radius: 12px;
+}
+.chat__price__opitions {
+    width: 75%;
+    height: 35px;
+}
+
+.chat__price__opitions span {
+    width: 16px;
+    height: 16px;
+}
+
+.chat__price__opitions p {
+    font-size: 8px;
+    font-weight: 400;
+    margin-right: 0px;
+}
+
+.chat__price__opitions h1 {
+    color: #fff;
+    font-size: 11px;
+    font-weight: 500;
+} */
+}
+
+@media ( max-width: 700px){
+    body{
+    max-width: 700px;
+    max-height: 690px;
+    }
+
+    .container{
+    max-width: 700px;
+    max-height: 690px;
+    }
+
+.hero__shape__1{
+    width: 350px;
+    height: 70%;
+    left: -10%;
+border-bottom-left-radius: 200px;
+}
+.hero__shape__2{
+    top: 35%;
+    left: 70%;
+    width: 320px;
+    height: 70%;
+    
+    border-top-right-radius: 300px;
+}
+
+.hero__phone__content{
+    height: 380px;
+    width: 180px;
+    border-radius: 30px;
+    top: 38%;
+    left: 45%;
+    transform: translate(-50%, -50%); 
+}
+
+.hero__phone__screen{
+    width: 170px;
+    height: 97%;
+    background-color: hsl(270, 20%, 96%);
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+
+
+.hero__text {
+  top: 80%;
+  left: 45%;
+  width: 320px;
+}
+
+.hero__text h1{
+    margin-bottom: 15px;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.hero__text p{
+    color: hsl(273, 4%, 51%);
+    line-height: 2;
+    
+}
+
+
+
+.hero__phone__top__notch{
+    width: 95px;
+    height: 19px;
+    border-bottom-left-radius: 13px;
+    border-bottom-right-radius: 13px;
+}
+
+
+
+.hero__phone__screen__top__bar{
+    height: 55px;
+}
+
+
+.bar__profile__info__container{
+    gap: 7px;
+
+    margin-right: 15px;
+}
+
+.bar__back__icon > span {
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.bar__burger__icon > span{
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.bar__profile__img {
+  width: 20px;
+  height: 20px;
+  border: solid 1.5px hsl(0, 100%, 100%);
+}
+
+.bar__profile__name{
+    font-size: 10px;
+    font-weight: 400;
+}
+.bar__status__text{
+    font-size: 7px;
+}
+
+
+.chat__text__placeholder{
+    width: 85%;
+    height: 25px;
+    border-radius: 15px;
+}
+
+
+.chat__text__placeholder > span{
+    font-size: 8px;
+    left: 25%;
+}
+.chat__text__placeholder > div{
+    width: 20px;          
+    height: 20px;
+    font-size: 10px;
+}
+
+
+.messages__recieved > p,
+.messages__sent > p {
+    padding: 4px 7px;
+    margin: 4px 5px;
+    border-radius: 10px;
+    font-size: 7px;
+}
+
+.chat_imgs {
+    display: flex;
+    justify-content: end;
+    gap: 5px; 
+    margin: 4px;
+    padding-right: 4px;
+}
+
+.chat_imgs img {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+}
+
+
+
+.chat__price__opitions {
+    width: 70%;
+    height: 25px;
+    margin: 5px 5px;
+    padding: 7px 7px;
+    border-radius:10px 10px 10px 2px ; 
+}
+
+
+.chat__price__opitions span {
+    width: 10px;
+    height: 10px;
+}
+
+
+.chat__price__opitions p {
+    width: 40px;
+    font-size: 7px;
+    font-weight: 300;
+    margin-right: 15px;
+}
+
+.chat__price__opitions h1 {
+    font-size: 10px;
+}
+
+
+
+}
+
+
+
+
+
+
+
+@media (max-width: 376px) {
+  
+body{
+    max-width: 375px;
+}
+.container{
+    max-height: 667px;
+    max-width: 375;
+
+}
+
+.hero__shape__1{
+    height: 445px;
+    width: 360px;
+    left: -50%;
+    border-bottom-right-radius: 550px;
+}
+
+.hero__shape__2{
+    display: none;
+    width: 0;
+    height: 0;
+}
+
+.hero__phone__content{
+    height: 420px;
+    width: 200px;
+    border-radius: 25px;
+    top: 7%;
+    left: 50%;
+    transform: translate( -50%, 0); 
+}
+
+
+
+
+.hero__phone__screen{
+    width: 185px;
+    height: 97%;
+    background-color: hsl(270, 20%, 96%);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+
+.hero__text {
+  top: 75%;
+  left: 50%;
+  transform: translate(-50%, 0); 
+  width: 83%;
+}
+
+.hero__text h1{
+    margin-bottom: 10px;
+    text-align: center;
+    font-weight: 450;
+    font-size: 25px;
+}
+
+.hero__text p{
+    line-height: 1.7;
+    font-size: 13px;
+    text-align: center;
+}
+
+.hero__phone__top__notch{
+    width: 100px;
+    height: 20px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+}
+
+.hero__phone__screen__top__bar{
+    height: 57px;
+}
+
+.bar__profile__info__container{
+    margin-right: 30px;
+    text-align: left;
+}
+
+.bar__back__icon{
+margin-right: 3px;
+}
+
+.bar__back__icon > span {
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.bar__burger__icon > span{
+    font-size: 13px;
+    font-weight: 300;
+}
+
+
+.bar__profile__name{
+    font-size: 9px;
+    font-weight: 400;
+}
+.bar__status__text{
+    font-size: 7px;
+    font-weight: 400;
+}
+
+.chat__text__placeholder{
+    width: 87%;
+    height: 27px;
+    bottom: 12px;
+}
+
+.chat__text__placeholder > span{
+    font-size: 7px;
+    font-weight: 300;
+}
+
+.chat__text__placeholder > div{
+    width: 20px;          
+    height: 20px;
+}
+
+.messages__recieved > p,
+.messages__sent > p {
+    padding: 6px 8px;
+    margin: 5px 7px;
+    font-size: 7px;
+}
+
+.chat__text__placeholder > div .material-symbols-outlined {
+    font-size: 14px;
+}
+
+.chat_imgs {
+    gap: 5px; 
+    margin: 3px;
+    padding-right: 3px;
+}
+.chat_imgs img {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+}
+
+.chat__price__opitions {
+    width: 70%;
+    height: 25px;
+    margin: 5px 7px;
+    padding: 6px 8px;
+    border-radius:11px 11px 11px 2px ; 
+    gap: 7px; 
+}
+
+.chat__price__opitions span {
+    width: 10px;
+    height: 10px;
+}
+
+.chat__price__opitions p {
+    width: 150px;
+    font-size: 6px;
+    margin-right: 10px;
+}
+.chat__price__opitions h1 {
+    font-size: 10px;
+    font-weight: 500;
+}
+}
